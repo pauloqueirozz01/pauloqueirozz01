@@ -41,8 +41,7 @@ Atualmente, estou desenvolvendo um backend em **Java**, explorando a construçã
 ---
 
 ## 📊 GitHub
-
-[![pauloqueirozz01's GitHub Stats](https://www.githubstats.tech/api/card?username=pauloqueirozz01&theme=moonlight-ii&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
+[![pauloqueirozz01's GitHub Stats](https://www.githubstats.tech/api/card?username=pauloqueirozz01&theme=catppuccin-mocha&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 ![Top Languages](https://git-hub-stats-card-generator.vercel.app/api/svg?username=pauloqueirozz01&type=languages)
 
