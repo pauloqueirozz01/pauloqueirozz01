@@ -42,7 +42,7 @@ Atualmente, estou desenvolvendo um backend em **Java**, explorando a construçã
 
 ## 📊 GitHub
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=pauloqueirozz01&rank_icon=github&custom_title=my%20stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&theme=nord)](https://github-stats-extended.vercel.app/api?username=pauloqueirozz01&rank_icon=github&custom_title=my%20stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&theme=nord)
+[![pauloqueirozz01's GitHub Stats](https://www.githubstats.tech/api/card?username=pauloqueirozz01&theme=moonlight-ii&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 
 ![Top Languages](https://git-hub-stats-card-generator.vercel.app/api/svg?username=pauloqueirozz01&type=languages)
 
